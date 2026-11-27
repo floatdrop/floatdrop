@@ -1,17 +1,4 @@
-# Vsevolod Strukchinsky
-
 I build things in Go and Zig, and write about it at [strukchinsky.ru](https://strukchinsky.ru).
-
-## Projects
-
-| Project | What it is |
-| --- | --- |
-| [moq-go](https://github.com/floatdrop/moq-go) | Go implementation of the IETF MoQ Transport protocol and relay |
-| [grpcproc](https://github.com/floatdrop/grpcproc) | Erlang-style processes for Go over gRPC ([docs](https://floatdrop.github.io/grpcproc/)) |
-| [evict](https://github.com/floatdrop/evict) | Fixed-capacity in-memory caches for Go |
-| [fsm](https://github.com/floatdrop/fsm) | A small finite state machine for Go 1.27+ |
-| [chan](https://github.com/floatdrop/chan) | Generic channel utilities for Go 1.27+ |
-| [debounce](https://github.com/floatdrop/debounce) | A zero-allocation debouncer |
 
 ## Recent posts
 
