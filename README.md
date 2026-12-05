@@ -1,5 +1,8 @@
 I build things in Go and Zig, and write about it at [strukchinsky.ru](https://strukchinsky.ru).
 
+- [https://zoxy.io](zoxy.io) – A zero-allocation reverse proxy, written in Zig
+- [https://braid.services](braid.services) – A set of Go modules for Erlang-style processes.
+
 ## Recent posts
 
 <!-- posts:start -->
