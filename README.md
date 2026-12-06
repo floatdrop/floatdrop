@@ -6,6 +6,8 @@ I build things in Go and Zig, and write about it at [strukchinsky.ru](https://st
 ## Recent posts
 
 <!-- posts:start -->
+- **[A method that only exists in tests](https://strukchinsky.ru/blog/export-test/)** · Dec 6, 2026<br>
+  A Go method declared in a \_test.go file is part of the type only while its package is being tested.
 - **[Why otter does not scale](https://strukchinsky.ru/blog/otter/)** · Nov 23, 2026<br>
   Otter’s reads get faster with every core you add, but its new keys don’t.
 - **[Zero allocations, one thread — a simpler load balancer](https://strukchinsky.ru/blog/zoxy/)** · Nov 19, 2026<br>
