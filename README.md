@@ -6,6 +6,8 @@ I build things in Go and Zig, and write about it at [strukchinsky.ru](https://st
 ## Recent posts
 
 <!-- posts:start -->
+- **[What breaks a Go module checksum?](https://strukchinsky.ru/blog/go-sum/)** · Dec 17, 2026<br>
+  Go hashes filenames as well as file contents, so renaming README.md to Readme.md changes a module’s checksum.
 - **[A method that only exists in tests](https://strukchinsky.ru/blog/export-test/)** · Dec 6, 2026<br>
   A Go method declared in a \_test.go file is part of the type only while its package is being tested.
 - **[Why otter does not scale](https://strukchinsky.ru/blog/otter/)** · Nov 23, 2026<br>
