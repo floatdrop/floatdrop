@@ -6,6 +6,8 @@ I build things in Go and Zig, and write about it at [strukchinsky.ru](https://st
 ## Recent posts
 
 <!-- posts:start -->
+- **[Go Doesn’t Need Another HTTP Framework](https://strukchinsky.ru/blog/go-http-framework/)** · Dec 23, 2026<br>
+  I can register a route with the standard library.
 - **[What breaks a Go module checksum?](https://strukchinsky.ru/blog/go-sum/)** · Dec 17, 2026<br>
   Go hashes filenames as well as file contents, so renaming README.md to Readme.md changes a module’s checksum.
 - **[A method that only exists in tests](https://strukchinsky.ru/blog/export-test/)** · Dec 6, 2026<br>
